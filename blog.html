@@ -144,8 +144,7 @@
       .richard-card-photo { width: 100%; height: 280px; padding: 0; }
       .richard-card-text { padding: 2rem 1.5rem; }
       .section-heading, .contact-headline { text-align: center; }
-      .services-header, .feasibility-header { flex-wrap: wrap; }
-      .feasibility-header-sub { margin-left: 0; width: 100%; }
+      .services-header { flex-wrap: wrap; }
     }
 
     .nav-contact-bar {
@@ -338,56 +337,6 @@
     </div>
   </section>
 
-  <!-- FEASIBILITY ENGINE -->
-  <section id="feasibility" class="feasibility-section mono-line-b">
-    <div class="max-w-editorial mx-auto">
-
-      <div class="feasibility-header">
-        <span class="feasibility-header-tag">[Engine]</span>
-        <h2 class="feasibility-header-title">Feasibility Engine</h2>
-        <span class="feasibility-header-sub">Enter a property address to get your complexity score.</span>
-      </div>
-
-      <div class="feasibility-input-row" id="feasibility-input-row">
-        <div class="feasibility-address-wrap">
-          <input
-            type="text"
-            id="feasibility-address"
-            placeholder="Start typing a Queenstown or Wanaka address..."
-            autocomplete="off"
-            aria-label="Property address for feasibility assessment"
-          >
-        </div>
-        <button class="feasibility-submit" id="feasibility-submit" aria-label="Assess this property">
-          Assess Property
-        </button>
-      </div>
-
-      <div class="feasibility-error" id="feasibility-error" role="alert" aria-live="polite"></div>
-
-      <div class="feasibility-result" id="feasibility-result" aria-live="polite">
-
-        <div class="score-panel">
-          <span class="score-label-tag">[Complexity Score]</span>
-          <p class="score-number" id="score-number">--</p>
-          <p class="score-band" id="score-band"></p>
-          <div class="score-meter" role="meter" aria-label="Complexity score meter">
-            <div class="score-meter-fill" id="score-meter-fill"></div>
-          </div>
-        </div>
-
-        <div class="recommendation-panel">
-          <p class="rec-address" id="rec-address"></p>
-          <h3 class="rec-headline" id="rec-headline"></h3>
-          <p class="rec-body" id="rec-body"></p>
-          <a href="index.html#contact" class="rec-cta" id="rec-cta"></a>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
   <!-- GOOGLE REVIEWS -->
   <section id="reviews" class="mono-line-b bg-ink text-canvas">
     <div class="max-w-editorial mx-auto">
@@ -400,7 +349,28 @@
       </div>
 
       <div id="review-feed" class="testimonials-grid">
-        <p class="review-loading">Loading reviews...</p>
+
+        <div class="testimonial-card">
+          <p class="testimonial-quote">We were on a strict, tight deadline to acquire 365VA consent as part of our purchase of a property in Arrowtown. The results were successful and incredibly prompt - we ended up with a positive decision within weeks and a week earlier than our deadline. Couldn't recommend Richard more highly. Worth every cent.</p>
+          <div class="testimonial-author">
+            <p class="testimonial-role">Outcome: 365-Day Visitor Accommodation Approval</p>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-quote">We contacted Richard to manage the Resource Consent for a new investment property in Queenstown, and he was fantastic to deal with. He made the whole process seamless and completely stress-free. His communication was clear, he knew exactly what was required, and everything was handled efficiently from start to finish.</p>
+          <div class="testimonial-author">
+            <p class="testimonial-role">Outcome: Resource Consent Granted for Investment Property</p>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-quote">This is the second time we have used Richard for our resource consent application. The application was so well put together that Council processed it in record time. This is money really well spent - it saves you time and money with Council and makes for a stress-free process.</p>
+          <div class="testimonial-author">
+            <p class="testimonial-role">Outcome: New Build and Visitor Accommodation Approval</p>
+          </div>
+        </div>
+
       </div>
 
       <div style="text-align:center;padding:1rem 1.5rem 3rem;">
@@ -469,9 +439,6 @@
 
   <script src="assets/js/gsap.min.js"></script>
   <script src="assets/js/cursor.js"></script>
-  <script src="assets/js/reviews.js"></script>
-  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBmjbU31JkagqQhOnU2caCdqGMdTcZwHtA&libraries=places"></script>
-  <script src="assets/js/feasibility.js"></script>
 
 </body>
 </html>
