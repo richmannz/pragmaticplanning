@@ -57,7 +57,7 @@ Site is live at: `https://pragmaticplanning.slrclaude.workers.dev`
 - **Feasibility Engine** removed from blog.html, with the Maps JS script, its key and `assets/js/feasibility.js`. Article callouts that promoted it now link to `index.html#contact`.
 - **Live reviews** removed: `/api/reviews` route deleted from `_worker.js`, old reviews-only `_worker/worker.js` and `assets/js/reviews.js` deleted. The blog reviews block now shows the three home page quotes plus the Google reviews link.
 - Visitors still reach the reviews through the "Read Google Reviews" buttons, which open the Google Maps listing (Place ID `ChIJa8tLe4Md1akRE1bdhNsvO_g`).
-- Worker secret `GOOGLE_API_KEY` is no longer used and can be deleted from the Worker. The Google keys themselves can be deleted in Google Cloud.
+- Worker secret `GOOGLE_API_KEY` is no longer used and can be deleted from the Worker. The Google API keys were deleted in Google Cloud on 04 December 2026.
 
 ### Known Issue
 - `assets/css/input.css` has a pre-existing build error: `@apply text-ink` in `@layer base`. `main.css` must be patched directly. Fix: define `ink` colour in `tailwind.config.js`.
