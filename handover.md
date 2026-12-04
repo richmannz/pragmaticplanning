@@ -48,21 +48,16 @@ Site is live at: `https://pragmaticplanning.slrclaude.workers.dev`
 
 ### Cloudflare Worker
 - Worker name: `pragmaticplanning`
-- `_worker.js` in project root handles API routing
-- `GOOGLE_API_KEY` bound as a secret directly on the Worker
+- `_worker.js` in project root handles API routing (only route: `/api/contact`)
 - `.assetsignore` excludes `_worker.js` and `_worker/` from static assets
 - No CORS references in code - variable named `responseHeaders`
 
-### Google API Keys
-- **Reviews key**: Server-side only, stored as Worker secret `GOOGLE_API_KEY` (rolled twice)
-- **Feasibility key**: `AIzaSyBmjbU31JkagqQhOnU2caCdqGMdTcZwHtA` - in blog.html, restricted to pragmaticplanning.co.nz domain. Previous key rotated 09 June 2026 after GitGuardian flagged it in repo history.
-- Place ID: `ChIJa8tLe4Md1akRE1bdhNsvO_g`
-
-### Feasibility Engine
-- Lives on blog.html (removed from homepage)
-- Google Maps JS API loaded without `loading=async` (required for Places autocomplete timing)
-- QLDC locality list includes: jack's point, frankton, fernhill, kelvin heights, lake hayes, shotover, closeburn, albert town, hawea flat, makarora, cardrona, etc.
-- Checks adminArea, locality, sublocality AND formatted_address for QLDC detection
+### Google APIs (removed 04 December 2026)
+- The site no longer calls any Google API. The Google Cloud trial ended with no billing, so every Places call was failing.
+- **Feasibility Engine** removed from blog.html, with the Maps JS script, its key and `assets/js/feasibility.js`. Article callouts that promoted it now link to `index.html#contact`.
+- **Live reviews** removed: `/api/reviews` route deleted from `_worker.js`, old reviews-only `_worker/worker.js` and `assets/js/reviews.js` deleted. The blog reviews block now shows the three home page quotes plus the Google reviews link.
+- Visitors still reach the reviews through the "Read Google Reviews" buttons, which open the Google Maps listing (Place ID `ChIJa8tLe4Md1akRE1bdhNsvO_g`).
+- Worker secret `GOOGLE_API_KEY` is no longer used and can be deleted from the Worker. The Google keys themselves can be deleted in Google Cloud.
 
 ### Known Issue
 - `assets/css/input.css` has a pre-existing build error: `@apply text-ink` in `@layer base`. `main.css` must be patched directly. Fix: define `ink` colour in `tailwind.config.js`.
@@ -78,9 +73,8 @@ Site is live at: `https://pragmaticplanning.slrclaude.workers.dev`
 
 ## On Domain Go-Live
 1. `_worker.js` already includes `pragmaticplanning.co.nz` in allowed origins
-2. No changes needed to `reviews.js` - uses relative `/api/reviews` path
-3. Replace analytics token in all HTML files
-4. Test Core Web Vitals
+2. Replace analytics token in all HTML files
+3. Test Core Web Vitals
 
 ---
 
