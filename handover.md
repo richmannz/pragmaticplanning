@@ -66,7 +66,7 @@ Site is live at: `https://pragmaticplanning.slrclaude.workers.dev`
 
 ## Pending
 
-- **Recent Projects**: 4x placeholder cards need real content from Richard
+- **Recent Projects**: 4x placeholder cards need real content from Richard. Section and all "Projects" nav links are hidden (`hidden` + `display:none`) since 04 December 2026; remove both to restore once a few real projects are in
 - **Analytics token**: Replace `REPLACE_WITH_TOKEN` in all HTML files with Cloudflare Web Analytics token
 - **Custom domain**: Connect `pragmaticplanning.co.nz` to Cloudflare Workers deployment
 - **Google Business Profile**: Richard to remove street address to prevent property listings appearing behind reviews panel
